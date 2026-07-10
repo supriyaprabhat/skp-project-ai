@@ -101,7 +101,7 @@ pub fn release_info() -> ReleaseInfo {
             "description",
             "Offline-first AI coding agent for Windows with local and cloud model support.",
         ),
-        publisher: text(&metadata, "publisher", "SKP"),
+        publisher: text(&metadata, "publisher", "Supriya Prabhat"),
         identifier: text(&metadata, "identifier", "com.skp.codingagent"),
         version: env!("CARGO_PKG_VERSION").to_string(),
         release_channel: text(&metadata, "releaseChannel", "rc"),

@@ -109,7 +109,7 @@ export function AboutPage() {
           <Info label="Platform" value={`${info?.platform ?? "Windows"} ${info?.architecture ?? ""}`} />
           <Info label="Tauri version" value={info?.tauriVersion ?? "Loading"} />
           <Info label="Frontend version" value={info?.frontendVersion ?? "Loading"} />
-          <Info label="Publisher" value={info?.publisher ?? "SKP"} />
+          <Info label="Publisher" value={info?.publisher ?? "Supriya Prabhat"} />
         </div>
       </section>
 

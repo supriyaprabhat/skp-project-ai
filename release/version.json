@@ -2,7 +2,7 @@
   "appName": "SKP",
   "productName": "SKP Coding Agent",
   "description": "Offline-first AI coding agent for Windows with local and cloud model support.",
-  "publisher": "SKP",
+  "publisher": "Supriya Prabhat",
   "identifier": "com.skp.codingagent",
   "version": "0.9.0-rc.1",
   "releaseChannel": "rc",

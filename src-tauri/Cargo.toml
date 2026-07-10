@@ -2,7 +2,7 @@
 name = "skp"
 version = "0.9.0-rc.1"
 description = "Offline-first AI coding agent for Windows with local and cloud model support."
-authors = ["SKP"]
+authors = ["Supriya Prabhat"]
 edition = "2021"
 
 [lib]
