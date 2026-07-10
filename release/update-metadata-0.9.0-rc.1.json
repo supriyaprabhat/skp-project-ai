@@ -1,0 +1,11 @@
+{
+  "latestVersion": "0.9.0-rc.1",
+  "channel": "stable",
+  "releaseDate": "2026-07-10",
+  "downloadUrl": "",
+  "changelog": [
+    "Prepared Windows Release Candidate packaging foundation",
+    "Added Security Center and release hardening checks",
+    "Added project bootstrap, controlled command runner, and readiness gating"
+  ]
+}

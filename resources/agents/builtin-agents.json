@@ -1,0 +1,32 @@
+[
+  {
+    "id": "planner-agent",
+    "name": "Planner Agent",
+    "description": "Creates structured project plans and task breakdowns.",
+    "enabled": true
+  },
+  {
+    "id": "coder-agent",
+    "name": "Coder Agent",
+    "description": "Prepares approved file changes through SKP tools.",
+    "enabled": true
+  },
+  {
+    "id": "debugger-agent",
+    "name": "Debugger Agent",
+    "description": "Analyzes pasted errors and prepares approved fix plans.",
+    "enabled": true
+  },
+  {
+    "id": "reviewer-agent",
+    "name": "Reviewer Agent",
+    "description": "Reviews generated changes and risks.",
+    "enabled": true
+  },
+  {
+    "id": "auto-agent-router",
+    "name": "Auto Agent Router",
+    "description": "Routes user requests to the most relevant enabled agent.",
+    "enabled": true
+  }
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "react-vite", "name": "React/Vite", "sourceType": "generator", "command": "npm create vite@latest" },
+  { "id": "node-api", "name": "Node.js API", "sourceType": "generator", "command": "npm init" },
+  { "id": "laravel", "name": "Laravel", "sourceType": "generator", "command": "composer create-project laravel/laravel" },
+  { "id": "flutter", "name": "Flutter", "sourceType": "generator", "command": "flutter create" },
+  { "id": "html-css-js", "name": "HTML/CSS/JavaScript", "sourceType": "definition" },
+  { "id": "tailwind-website", "name": "Tailwind Website", "sourceType": "generator" },
+  { "id": "portfolio", "name": "Portfolio Website", "sourceType": "definition" },
+  { "id": "crm", "name": "CRM Starter", "sourceType": "definition" },
+  { "id": "react-dashboard", "name": "React Dashboard", "sourceType": "generator" }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": "react-vite", "name": "React/Vite", "requiredTools": ["node", "npm"], "devCommand": "npm run dev" },
+  { "id": "laravel", "name": "Laravel", "requiredTools": ["php", "composer"], "devCommand": "php artisan serve" },
+  { "id": "flutter", "name": "Flutter", "requiredTools": ["flutter", "dart"], "devCommand": "flutter run" }
+]

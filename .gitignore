@@ -1,0 +1,15 @@
+node_modules/
+dist/
+target/
+src-tauri/target/
+
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
+Thumbs.db
+.skp/
+v1.zip
+.agents

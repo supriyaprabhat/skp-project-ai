@@ -1,0 +1,26 @@
+{
+  "allowedExecutables": [
+    "node",
+    "npm",
+    "npx",
+    "php",
+    "composer",
+    "flutter",
+    "dart",
+    "git",
+    "cargo",
+    "rustc",
+    "code",
+    "docker",
+    "docker-compose"
+  ],
+  "blockedPatterns": [
+    "encodedcommand",
+    "git reset --hard",
+    "git clean -fd",
+    "force push",
+    "registry modification",
+    "privilege escalation",
+    "windows device paths"
+  ]
+}

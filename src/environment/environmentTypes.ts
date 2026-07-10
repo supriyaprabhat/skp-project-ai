@@ -1,0 +1,23 @@
+export type EnvironmentReport = {
+  projectName: string;
+  projectPath: string;
+  projectType: string;
+  frameworks: string[];
+  languages: string[];
+  packageManagers: string[];
+  importantConfigFiles: string[];
+  devCommand: string | null;
+  buildCommand: string | null;
+  testCommand: string | null;
+  databaseIndicators: string[];
+  environmentFiles: string[];
+  hasReadme: boolean;
+  hasGitRepository: boolean;
+  hasDockerFiles: boolean;
+  missingRecommendedFiles: string[];
+  warnings: string[];
+  lastScannedAt: string;
+  fileCount: number;
+  scanDurationMs: number;
+  scanTruncated: boolean;
+};

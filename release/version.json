@@ -1,0 +1,16 @@
+{
+  "appName": "SKP",
+  "productName": "SKP Coding Agent",
+  "description": "Offline-first AI coding agent for Windows with local and cloud model support.",
+  "publisher": "SKP",
+  "identifier": "com.skp.codingagent",
+  "version": "0.9.0-rc.1",
+  "releaseChannel": "rc",
+  "releaseName": "SKP Release Candidate 1",
+  "buildProfile": "release-candidate",
+  "licenseStatus": "Free",
+  "copyright": "Copyright (c) 2026 SKP",
+  "updateMetadataUrl": "",
+  "issueUrl": "",
+  "documentationUrl": ""
+}

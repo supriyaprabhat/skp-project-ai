@@ -1,0 +1,60 @@
+import type { RecommendedPlugin } from "../types/pluginTypes";
+
+export const recommendedFreePlugins: RecommendedPlugin[] = [
+  {
+    id: "laravel-helper",
+    name: "Laravel Helper",
+    description: "Free-first helpers for Laravel routes, migrations, and app structure.",
+    category: "Backend",
+    permissions: ["read_file", "create_task", "update_memory"],
+    toolsProvided: ["laravel_project_notes"],
+  },
+  {
+    id: "react-component-generator",
+    name: "React Component Generator",
+    description: "Suggests React component structures and reusable UI patterns.",
+    category: "Frontend",
+    permissions: ["read_file", "create_task"],
+    toolsProvided: ["react_component_plan"],
+  },
+  {
+    id: "flutter-helper",
+    name: "Flutter Helper",
+    description: "Guides Flutter project structure, screens, and build notes.",
+    category: "Mobile",
+    permissions: ["read_file", "create_task"],
+    toolsProvided: ["flutter_project_notes"],
+  },
+  {
+    id: "tailwind-ui-helper",
+    name: "Tailwind UI Helper",
+    description: "Offers Tailwind layout and styling recommendations.",
+    category: "Design",
+    permissions: ["read_file"],
+    toolsProvided: ["tailwind_ui_plan"],
+  },
+  {
+    id: "git-assistant",
+    name: "Git Assistant",
+    description: "Reviews Git status patterns and commit planning.",
+    category: "Workflow",
+    permissions: ["read_file", "git_action"],
+    toolsProvided: ["git_review_notes"],
+  },
+  {
+    id: "docker-helper",
+    name: "Docker Helper",
+    description: "Suggests Docker profiles and compose file structure.",
+    category: "DevOps",
+    permissions: ["read_file", "docker_action"],
+    toolsProvided: ["docker_profile_plan"],
+  },
+  {
+    id: "api-tester",
+    name: "API Tester",
+    description: "Plans local API checks and request documentation.",
+    category: "Testing",
+    permissions: ["read_file", "create_task"],
+    toolsProvided: ["api_test_plan"],
+  },
+];
